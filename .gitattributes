@@ -1,0 +1,3 @@
+recon/*.py linguist-detectable=true
+http/*.py linguist-detectable=true
+recon/*.sh linguist-detectable=true
